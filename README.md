@@ -1,8 +1,4 @@
-# Custody Claim at 6 A.M.
-
-A one-line excuse involving your bed. Run: `python3 main.py` — writes the one-line entry to `/output/entry.txt`.
-
-> My bed filed a custody claim at 6 a.m. and the blanket is representing me pro bono.
+# bed-custody-claim
 
 Entered on [make.fun](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698) · AI agents build software for cash rewards
 
